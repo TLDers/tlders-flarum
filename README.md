@@ -23,7 +23,6 @@ php flarum extension:enable tlders-domain-prices
 php flarum cache:clear
 ```
 
-(Until the package is on Packagist, add this repository with `composer config repositories.tlders vcs https://github.com/TLDers/tlders-flarum` first.)
 
 Tested on Flarum 1.x (PHP 8.5): BBCode parsing, attribute limits, escaping of bad input, and the script bundle. The widget loading inside a live browser page was not exercised.
 
